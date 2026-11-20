@@ -3,8 +3,8 @@ Template for developing future Kotlin applications.
 
 ## System Requirements
 
-1. JDK 26 + Kotlin 2.4
-2. Gradle 9.8
+1. JDK 27 + Kotlin 2.4
+2. Gradle 9.9
 3. Spring Boot 4.2
 4. Apache Tomcat 11.0
 
