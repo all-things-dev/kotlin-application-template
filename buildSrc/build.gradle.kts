@@ -37,8 +37,8 @@ kotlin {
 dependencies {
 
 	// Kotlin
-	implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
-	implementation("org.jetbrains.kotlin:kotlin-allopen:2.4.21")
+	implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
+	implementation("org.jetbrains.kotlin:kotlin-allopen:2.5.0")
 
 	// Spring Boot
 	implementation("org.springframework.boot:spring-boot-gradle-plugin:4.2.0")
