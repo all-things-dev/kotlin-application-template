@@ -1,3 +1,5 @@
+import gradle.kotlin.dsl.accessors._068a28e570142d93b0e4ce81cc396e9c.implementation
+import gradle.kotlin.dsl.accessors._068a28e570142d93b0e4ce81cc396e9c.testImplementation
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 // Plugins common for submodules
@@ -26,7 +28,7 @@ version = "1.0.0-SNAPSHOT"
 java {
 
 	// Java target compatibility
-	targetCompatibility = JavaVersion.VERSION_26
+	targetCompatibility = JavaVersion.VERSION_27
 }
 
 // Enabled by 'Kotlin' plugin
@@ -39,7 +41,7 @@ kotlin {
 		freeCompilerArgs.add("-Xjsr305=strict")
 
 		// Kotlin target compatibility
-		jvmTarget = JvmTarget.JVM_26
+		jvmTarget = JvmTarget.JVM_27
 	}
 }
 
